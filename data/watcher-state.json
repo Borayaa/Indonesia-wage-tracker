@@ -1,0 +1,345 @@
+{
+  "schemaVersion": 1,
+  "lastUpdatedIso": "2026-12-12T04:08:11.056Z",
+  "latestSnapshot": {
+    "capturedAtIso": "2026-12-12T04:08:11.055Z",
+    "upstreamVersion": "2026.08.27",
+    "upstreamDataAsOf": "2026-08-27",
+    "upstreamSourceDocumentsCount": 29,
+    "upstreamLiveOk": true,
+    "localOfficialPdfCount": 101,
+    "provincesWithOfficialPdf": 37,
+    "totalCities": 514,
+    "nullWageCities": 0,
+    "nonPdfFallbackPct": 8.17,
+    "csvSha256": "f918e50e2e358cdc64a80af0930b3ac705b000548d9491d0796cd1ec60ab6670"
+  },
+  "runs": [
+    {
+      "runId": "watch-1797048490971",
+      "startedAtIso": "2026-12-12T04:08:10.971Z",
+      "finishedAtIso": "2026-12-12T04:08:11.056Z",
+      "durationMs": 85,
+      "trigger": "cli",
+      "cadenceWindow": "PEAK_DECREE_WINDOW",
+      "snapshot": {
+        "capturedAtIso": "2026-12-12T04:08:11.055Z",
+        "upstreamVersion": "2026.08.27",
+        "upstreamDataAsOf": "2026-08-27",
+        "upstreamSourceDocumentsCount": 29,
+        "upstreamLiveOk": true,
+        "localOfficialPdfCount": 101,
+        "provincesWithOfficialPdf": 37,
+        "totalCities": 514,
+        "nullWageCities": 0,
+        "nonPdfFallbackPct": 8.17,
+        "csvSha256": "f918e50e2e358cdc64a80af0930b3ac705b000548d9491d0796cd1ec60ab6670"
+      },
+      "diff": {
+        "hasChanges": true,
+        "severity": "ACTION_REQUIRED",
+        "summary": "Detected 1 dataset update(s) ready for sync.",
+        "changes": [
+          "514-city CSV content hash updated: 90aba5ed -> f918e50e."
+        ]
+      },
+      "gates": [
+        {
+          "id": "exact-514-cities",
+          "label": "Exact 514 Kemendagri Cities",
+          "passed": true,
+          "actual": "514 cities",
+          "threshold": "== 514",
+          "detail": "Matches official Kemendagri level-1 regency/city registry line-for-line."
+        },
+        {
+          "id": "zero-null-wages",
+          "label": "Zero NULL or Invalid Wages",
+          "passed": true,
+          "actual": "0 NULLs",
+          "threshold": "== 0",
+          "detail": "Every city resolves to a positive integer IDR minimum wage."
+        },
+        {
+          "id": "fallback-under-20",
+          "label": "Non-PDF Fallback Ceiling",
+          "passed": true,
+          "actual": "8.17%",
+          "threshold": "<= 20.00%",
+          "detail": "Guarantees >=80% of all 514 cities trace directly to signed SK Gubernur PDFs."
+        },
+        {
+          "id": "province-pdf-coverage",
+          "label": "Provincial Decree PDF Coverage",
+          "passed": true,
+          "actual": "37/38 provinces",
+          "threshold": ">= 35/38",
+          "detail": "Signed official provincial decrees archived in data/jdih-pdfs/."
+        },
+        {
+          "id": "umk-floor-invariant",
+          "label": "Statutory Floor (UMK >= UMP)",
+          "passed": true,
+          "actual": "0 violations · SHA f918e50e",
+          "threshold": "0 violations",
+          "detail": "Per PP 51/2023, no regency/city wage may fall below its binding provincial UMP."
+        }
+      ],
+      "allGatesPassed": true,
+      "stageTraces": [
+        {
+          "stageId": "schedule",
+          "status": "PASSED",
+          "durationMs": 1,
+          "detail": "Peak Decree Window active (0 */6 * 11-12 * · every 6h · target FY 2027)."
+        },
+        {
+          "stageId": "detect",
+          "status": "PASSED",
+          "durationMs": 82,
+          "detail": "calcuid.com live v2026.08.27 (29 source documents, as of 2026-08-27)."
+        },
+        {
+          "stageId": "acquire",
+          "status": "PASSED",
+          "durationMs": 1,
+          "detail": "101 signed SK Gubernur PDFs verified across 37/38 provinces in data/jdih-pdfs/."
+        },
+        {
+          "stageId": "ocr",
+          "status": "PASSED",
+          "durationMs": 1,
+          "detail": "322 verified rows (112 free unpdf digital-born · 210 visual OCR)."
+        },
+        {
+          "stageId": "reconcile",
+          "status": "PASSED",
+          "durationMs": 1,
+          "detail": "5/5 compliance gates passed (514 cities, 0 NULLs, 8.17% non-PDF fallback)."
+        },
+        {
+          "stageId": "publish",
+          "status": "PASSED",
+          "durationMs": 1,
+          "detail": "Detected 1 dataset update(s) ready for sync. Persisted to data/watcher-state.json."
+        }
+      ]
+    },
+    {
+      "runId": "watch-1797047142448",
+      "startedAtIso": "2026-12-12T03:45:42.448Z",
+      "finishedAtIso": "2026-12-12T03:45:42.483Z",
+      "durationMs": 35,
+      "trigger": "manual",
+      "cadenceWindow": "PEAK_DECREE_WINDOW",
+      "snapshot": {
+        "capturedAtIso": "2026-12-12T03:45:42.482Z",
+        "upstreamVersion": "2026.08.27",
+        "upstreamDataAsOf": "2026-08-27",
+        "upstreamSourceDocumentsCount": 29,
+        "upstreamLiveOk": true,
+        "localOfficialPdfCount": 101,
+        "provincesWithOfficialPdf": 37,
+        "totalCities": 514,
+        "nullWageCities": 0,
+        "nonPdfFallbackPct": 8.17,
+        "csvSha256": "90aba5ed6d81a3649495158a062b5d0a95ee1c0138e70917b7a0f9c1ac5470fb"
+      },
+      "diff": {
+        "hasChanges": false,
+        "severity": "NONE",
+        "summary": "No upstream or local corpus changes since 2026-12-12 (feed v2026.08.27, SHA 90aba5ed).",
+        "changes": []
+      },
+      "gates": [
+        {
+          "id": "exact-514-cities",
+          "label": "Exact 514 Kemendagri Cities",
+          "passed": true,
+          "actual": "514 cities",
+          "threshold": "== 514",
+          "detail": "Matches official Kemendagri level-1 regency/city registry line-for-line."
+        },
+        {
+          "id": "zero-null-wages",
+          "label": "Zero NULL or Invalid Wages",
+          "passed": true,
+          "actual": "0 NULLs",
+          "threshold": "== 0",
+          "detail": "Every city resolves to a positive integer IDR minimum wage."
+        },
+        {
+          "id": "fallback-under-20",
+          "label": "Non-PDF Fallback Ceiling",
+          "passed": true,
+          "actual": "8.17%",
+          "threshold": "<= 20.00%",
+          "detail": "Guarantees >=80% of all 514 cities trace directly to signed SK Gubernur PDFs."
+        },
+        {
+          "id": "province-pdf-coverage",
+          "label": "Provincial Decree PDF Coverage",
+          "passed": true,
+          "actual": "37/38 provinces",
+          "threshold": ">= 35/38",
+          "detail": "Signed official provincial decrees archived in data/jdih-pdfs/."
+        },
+        {
+          "id": "umk-floor-invariant",
+          "label": "Statutory Floor (UMK >= UMP)",
+          "passed": true,
+          "actual": "0 violations · SHA 90aba5ed",
+          "threshold": "0 violations",
+          "detail": "Per PP 51/2023, no regency/city wage may fall below its binding provincial UMP."
+        }
+      ],
+      "allGatesPassed": true,
+      "stageTraces": [
+        {
+          "stageId": "schedule",
+          "status": "PASSED",
+          "durationMs": 1,
+          "detail": "Peak Decree Window active (0 */6 * 11-12 * · every 6h · target FY 2027)."
+        },
+        {
+          "stageId": "detect",
+          "status": "PASSED",
+          "durationMs": 33,
+          "detail": "calcuid.com live v2026.08.27 (29 source documents, as of 2026-08-27)."
+        },
+        {
+          "stageId": "acquire",
+          "status": "PASSED",
+          "durationMs": 1,
+          "detail": "101 signed SK Gubernur PDFs verified across 37/38 provinces in data/jdih-pdfs/."
+        },
+        {
+          "stageId": "ocr",
+          "status": "PASSED",
+          "durationMs": 1,
+          "detail": "322 verified rows (112 free unpdf digital-born · 210 visual OCR)."
+        },
+        {
+          "stageId": "reconcile",
+          "status": "PASSED",
+          "durationMs": 1,
+          "detail": "5/5 compliance gates passed (514 cities, 0 NULLs, 8.17% non-PDF fallback)."
+        },
+        {
+          "stageId": "publish",
+          "status": "PASSED",
+          "durationMs": 1,
+          "detail": "No upstream or local corpus changes since 2026-12-12 (feed v2026.08.27, SHA 90aba5ed). Persisted to data/watcher-state.json."
+        }
+      ]
+    },
+    {
+      "runId": "watch-1797047071903",
+      "startedAtIso": "2026-12-12T03:44:31.903Z",
+      "finishedAtIso": "2026-12-12T03:44:31.920Z",
+      "durationMs": 17,
+      "trigger": "scheduled",
+      "cadenceWindow": "PEAK_DECREE_WINDOW",
+      "snapshot": {
+        "capturedAtIso": "2026-12-12T03:44:31.919Z",
+        "upstreamVersion": "2026.08.27",
+        "upstreamDataAsOf": "2026-08-27",
+        "upstreamSourceDocumentsCount": 29,
+        "upstreamLiveOk": true,
+        "localOfficialPdfCount": 101,
+        "provincesWithOfficialPdf": 37,
+        "totalCities": 514,
+        "nullWageCities": 0,
+        "nonPdfFallbackPct": 8.17,
+        "csvSha256": "90aba5ed6d81a3649495158a062b5d0a95ee1c0138e70917b7a0f9c1ac5470fb"
+      },
+      "diff": {
+        "hasChanges": false,
+        "severity": "INFO",
+        "summary": "Baseline initialized: feed v2026.08.27, 101 signed PDFs, 514/514 cities verified.",
+        "changes": []
+      },
+      "gates": [
+        {
+          "id": "exact-514-cities",
+          "label": "Exact 514 Kemendagri Cities",
+          "passed": true,
+          "actual": "514 cities",
+          "threshold": "== 514",
+          "detail": "Matches official Kemendagri level-1 regency/city registry line-for-line."
+        },
+        {
+          "id": "zero-null-wages",
+          "label": "Zero NULL or Invalid Wages",
+          "passed": true,
+          "actual": "0 NULLs",
+          "threshold": "== 0",
+          "detail": "Every city resolves to a positive integer IDR minimum wage."
+        },
+        {
+          "id": "fallback-under-20",
+          "label": "Non-PDF Fallback Ceiling",
+          "passed": true,
+          "actual": "8.17%",
+          "threshold": "<= 20.00%",
+          "detail": "Guarantees >=80% of all 514 cities trace directly to signed SK Gubernur PDFs."
+        },
+        {
+          "id": "province-pdf-coverage",
+          "label": "Provincial Decree PDF Coverage",
+          "passed": true,
+          "actual": "37/38 provinces",
+          "threshold": ">= 35/38",
+          "detail": "Signed official provincial decrees archived in data/jdih-pdfs/."
+        },
+        {
+          "id": "umk-floor-invariant",
+          "label": "Statutory Floor (UMK >= UMP)",
+          "passed": true,
+          "actual": "0 violations · SHA 90aba5ed",
+          "threshold": "0 violations",
+          "detail": "Per PP 51/2023, no regency/city wage may fall below its binding provincial UMP."
+        }
+      ],
+      "allGatesPassed": true,
+      "stageTraces": [
+        {
+          "stageId": "schedule",
+          "status": "PASSED",
+          "durationMs": 1,
+          "detail": "Peak Decree Window active (0 */6 * 11-12 * · every 6h · target FY 2027)."
+        },
+        {
+          "stageId": "detect",
+          "status": "PASSED",
+          "durationMs": 15,
+          "detail": "calcuid.com live v2026.08.27 (29 source documents, as of 2026-08-27)."
+        },
+        {
+          "stageId": "acquire",
+          "status": "PASSED",
+          "durationMs": 1,
+          "detail": "101 signed SK Gubernur PDFs verified across 37/38 provinces in data/jdih-pdfs/."
+        },
+        {
+          "stageId": "ocr",
+          "status": "PASSED",
+          "durationMs": 1,
+          "detail": "322 verified rows (112 free unpdf digital-born · 210 visual OCR)."
+        },
+        {
+          "stageId": "reconcile",
+          "status": "PASSED",
+          "durationMs": 1,
+          "detail": "5/5 compliance gates passed (514 cities, 0 NULLs, 8.17% non-PDF fallback)."
+        },
+        {
+          "stageId": "publish",
+          "status": "PASSED",
+          "durationMs": 1,
+          "detail": "Baseline initialized: feed v2026.08.27, 101 signed PDFs, 514/514 cities verified. Persisted to data/watcher-state.json."
+        }
+      ]
+    }
+  ]
+}

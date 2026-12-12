@@ -1,0 +1,6 @@
+{
+  "name": "UpahID — Indonesia Minimum Wage Registry",
+  "description": "Live multi-level Indonesia minimum wage explorer covering UMP, UMK, UMSP, and UMSK with official decree provenance, freshness auditing, and update automation status.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

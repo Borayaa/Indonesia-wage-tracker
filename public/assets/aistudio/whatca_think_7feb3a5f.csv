@@ -1,0 +1,67 @@
+city,source_count,linked_levels,linked_rows,post_area_name,sample_regions,source_sd_60,city_avg_sd_60,diff_sd_60,source_umum_60,city_avg_umum_60,diff_umum_60
+Kabupaten Manggarai Timur,3,1-1,1,Manggarai Timur,Kabupaten Manggarai Timur,450000,483333,-33333,750000,783333,-33333
+Kabupaten Manggarai Timur,3,1-1,1,Manggarai Timur,Kabupaten Manggarai Timur,500000,483333,16667,800000,783333,16667
+Kabupaten Manggarai Timur,3,1-1,1,Flores,Kabupaten Manggarai Timur,500000,483333,16667,800000,783333,16667
+Kabupaten Manggarai,2,1-1,1,Manggarai,Kabupaten Manggarai,450000,475000,-25000,750000,775000,-25000
+Kabupaten Manggarai,2,1-1,1,Flores,Kabupaten Manggarai,500000,475000,25000,800000,775000,25000
+Kabupaten Sumba Barat Daya,2,1-1,1,Sumba Barat Daya,Kabupaten Sumba Barat Daya,450000,475000,-25000,750000,775000,-25000
+Kabupaten Sumba Barat Daya,2,1-1,1,Sumba,Kabupaten Sumba Barat Daya,500000,475000,25000,800000,775000,25000
+Kabupaten Banyumas,28,1-1,1,Banyumas,Kabupaten Banyumas,400000,400000,0,750000,750000,0
+Kabupaten Banyumas,28,1-1,1,Purwokerto,Kabupaten Banyumas,400000,400000,0,750000,750000,0
+Kabupaten Banyumas,28,1-1,1,Purwokerto,Kabupaten Banyumas,400000,400000,0,750000,750000,0
+Kabupaten Banyumas,28,2-2,1,Cilongok,Cilongok,400000,400000,0,750000,750000,0
+Kabupaten Banyumas,28,2-2,1,Purwokerto Barat,Purwokerto Barat,400000,400000,0,750000,750000,0
+Kabupaten Banyumas,28,2-2,1,Lumbir,Lumbir,400000,400000,0,750000,750000,0
+Kabupaten Banyumas,28,2-2,1,Baturaden,Baturraden,400000,400000,0,750000,750000,0
+Kabupaten Banyumas,28,2-2,1,Sumbang,Sumbang,400000,400000,0,750000,750000,0
+Kabupaten Banyumas,28,2-2,1,Pekuncen,Pekuncen,400000,400000,0,750000,750000,0
+Kabupaten Banyumas,28,2-2,1,Kemranjen,Kemranjen,400000,400000,0,750000,750000,0
+Kabupaten Banyumas,28,2-2,1,Kalibagor,Kalibagor,400000,400000,0,750000,750000,0
+Kabupaten Banyumas,28,2-2,1,Gumelar,Gumelar,400000,400000,0,750000,750000,0
+Kabupaten Banyumas,28,2-2,1,Rawalo,Rawalo,400000,400000,0,750000,750000,0
+Kabupaten Banyumas,28,2-2,1,Sumpiuh,Sumpiuh,400000,400000,0,750000,750000,0
+Kabupaten Banyumas,28,2-2,1,Karanglewas,Karanglewas,400000,400000,0,750000,750000,0
+Kabupaten Banyumas,28,2-2,1,Patikraja,Patikraja,400000,400000,0,750000,750000,0
+Kabupaten Banyumas,28,2-2,1,Purwokerto Timur,Purwokerto Timur,400000,400000,0,750000,750000,0
+Kabupaten Banyumas,28,2-2,1,Jatilawang,Jatilawang,400000,400000,0,750000,750000,0
+Kabupaten Banyumas,28,2-2,1,Ajibarang,Ajibarang,400000,400000,0,750000,750000,0
+Kabupaten Banyumas,28,2-2,1,Kebasen,Kebasen,400000,400000,0,750000,750000,0
+Kabupaten Banyumas,28,2-2,1,Purwojati,Purwojati,400000,400000,0,750000,750000,0
+Kabupaten Banyumas,28,2-2,1,Wangon,Wangon,400000,400000,0,750000,750000,0
+Kabupaten Banyumas,28,2-2,1,Purwokerto Selatan,Purwokerto Selatan,400000,400000,0,750000,750000,0
+Kabupaten Banyumas,28,2-2,1,Tambak,Tambak,400000,400000,0,750000,750000,0
+Kabupaten Banyumas,28,2-2,1,Somagede,Somagede,400000,400000,0,750000,750000,0
+Kabupaten Banyumas,28,2-2,1,Sokaraja,Sokaraja,400000,400000,0,750000,750000,0
+Kabupaten Banyumas,28,2-2,1,Purwokerto Utara,Purwokerto Utara,400000,400000,0,750000,750000,0
+Kabupaten Banyumas,28,2-2,1,Kembaran,Kembaran,400000,400000,0,750000,750000,0
+Kabupaten Manggarai Barat,3,1-1,1,Manggarai Barat,Kabupaten Manggarai Barat,500000,500000,0,800000,800000,0
+Kabupaten Manggarai Barat,3,1-1,1,Manggarai Barat,Kabupaten Manggarai Barat,500000,500000,0,800000,800000,0
+Kabupaten Manggarai Barat,3,1-1,1,Flores,Kabupaten Manggarai Barat,500000,500000,0,800000,800000,0
+Kabupaten Ende,2,1-1,1,Ende,Kabupaten Ende,500000,500000,0,800000,800000,0
+Kabupaten Ende,2,1-1,1,Flores,Kabupaten Ende,500000,500000,0,800000,800000,0
+Kabupaten Lombok Barat,2,1-1,1,Lombok Barat,Kabupaten Lombok Barat,500000,500000,0,800000,800000,0
+Kabupaten Lombok Barat,2,1-1,1,Lombok,Kabupaten Lombok Barat,500000,500000,0,800000,800000,0
+Kabupaten Lombok Tengah,2,1-1,1,Lombok,Kabupaten Lombok Tengah,500000,500000,0,800000,800000,0
+Kabupaten Lombok Tengah,2,1-1,1,Lombok Tengah,Kabupaten Lombok Tengah,500000,500000,0,800000,800000,0
+Kabupaten Lombok Utara,2,1-1,1,Lombok,Kabupaten Lombok Utara,500000,500000,0,800000,800000,0
+Kabupaten Lombok Utara,2,1-1,1,Lombok Utara,Kabupaten Lombok Utara,500000,500000,0,800000,800000,0
+Kabupaten Nagekeo,2,1-1,1,Nagekeo,Kabupaten Nagekeo,500000,500000,0,800000,800000,0
+Kabupaten Nagekeo,2,1-1,1,Flores,Kabupaten Nagekeo,500000,500000,0,800000,800000,0
+Kabupaten Ngada,2,1-1,1,Ngada,Kabupaten Ngada,500000,500000,0,800000,800000,0
+Kabupaten Ngada,2,1-1,1,Flores,Kabupaten Ngada,500000,500000,0,800000,800000,0
+Kabupaten Pasuruan,2,1-1,1,Pasuruan,Kabupaten Pasuruan,450000,450000,0,750000,750000,0
+Kabupaten Pasuruan,2,1-1,1,Pasuruan,Kabupaten Pasuruan,450000,450000,0,750000,750000,0
+Kabupaten Sikka,2,1-1,1,Sikka,Kabupaten Sikka,500000,500000,0,800000,800000,0
+Kabupaten Sikka,2,1-1,1,Flores,Kabupaten Sikka,500000,500000,0,800000,800000,0
+Kabupaten Sumba Tengah,2,1-1,1,Sumba Tengah,Kabupaten Sumba Tengah,500000,500000,0,800000,800000,0
+Kabupaten Sumba Tengah,2,1-1,1,Sumba,Kabupaten Sumba Tengah,500000,500000,0,800000,800000,0
+Kabupaten Sumba Timur,2,1-1,1,Sumba Timur,Kabupaten Sumba Timur,500000,500000,0,800000,800000,0
+Kabupaten Sumba Timur,2,1-1,1,Sumba,Kabupaten Sumba Timur,500000,500000,0,800000,800000,0
+Kota Banda Aceh,2,1-1,1,Banda Aceh,Kota Banda Aceh,450000,450000,0,750000,750000,0
+Kota Banda Aceh,2,1-1,1,Banda Aceh,Kota Banda Aceh,450000,450000,0,750000,750000,0
+Kota Pasuruan,2,1-1,1,Pasuruan,Kota Pasuruan,450000,450000,0,750000,750000,0
+Kota Pasuruan,2,1-1,1,Pasuruan,Kota Pasuruan,450000,450000,0,750000,750000,0
+Kabupaten Gunungkidul,1,2-2,1,Wonosari,Wonosari,450000,450000,0,750000,750000,0
+Kabupaten Kulon Progo,1,2-2,1,Wates,Wates,450000,450000,0,750000,750000,0
+Kabupaten Pangkajene dan Kepulauan,1,2-2,1,Pangkajene,Pangkajene,500000,500000,0,800000,800000,0
+Kota Tidore Kepulauan,1,2-2,1,Tidore,Tidore,500000,500000,0,800000,800000,0

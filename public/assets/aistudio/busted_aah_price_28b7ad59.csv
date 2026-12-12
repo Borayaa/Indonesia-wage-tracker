@@ -1,0 +1,515 @@
+city,TK_60,TK_90,SD_60,SD_90,SMP_60,SMP_90,SMA_60,SMA_90,Mahasiswa_60,Mahasiswa_90,Umum_60,Umum_90,price_source
+Kabupaten Aceh Barat,,,,,,,,,,,,,city_or_child
+Kabupaten Aceh Barat Daya,,,,,,,,,,,,,city_or_child
+Kabupaten Aceh Besar,,,,,,,,,,,,,city_or_child
+Kabupaten Aceh Jaya,,,,,,,,,,,,,city_or_child
+Kabupaten Aceh Selatan,,,,,,,,,,,,,city_or_child
+Kabupaten Aceh Singkil,,,,,,,,,,,,,city_or_child
+Kabupaten Aceh Tamiang,,,,,,,,,,,,,city_or_child
+Kabupaten Aceh Tengah,,,,,,,,,,,,,city_or_child
+Kabupaten Aceh Tenggara,,,,,,,,,,,,,city_or_child
+Kabupaten Aceh Timur,,,,,,,,,,,,,city_or_child
+Kabupaten Aceh Utara,,,,,,,,,,,,,city_or_child
+Kabupaten Administrasi Kepulauan Seribu,,,,,,,,,,,,,city_or_child
+Kabupaten Agam,,,,,,,,,,,,,city_or_child
+Kabupaten Alor,,,,,,,,,,,,,city_or_child
+Kabupaten Asahan,,,,,,,,,,,,,city_or_child
+Kabupaten Asmat,,,,,,,,,,,,,city_or_child
+Kabupaten Badung,,,,,,,,,,,,,city_or_child
+Kabupaten Balangan,,,,,,,,,,,,,city_or_child
+Kabupaten Bandung,580000,,668000,712000,735000,808000,820000,904000,920000,1016000,1020000,1120000,province_sibling_avg
+Kabupaten Bandung Barat,580000,,668000,712000,735000,808000,820000,904000,920000,1016000,1020000,1120000,province_sibling_avg
+Kabupaten Banggai,,,,,,,,,,,,,city_or_child
+Kabupaten Banggai Kepulauan,,,,,,,,,,,,,province_sibling_avg
+Kabupaten Banggai Laut,,,,,,,,,,,,,province_sibling_avg
+Kabupaten Bangka,,,,,,,,,,,,,city_or_child
+Kabupaten Bangka Barat,,,,,,,,,,,,,city_or_child
+Kabupaten Bangka Selatan,,,,,,,,,,,,,city_or_child
+Kabupaten Bangka Tengah,,,,,,,,,,,,,city_or_child
+Kabupaten Bangkalan,,,,,,,,,,,,,city_or_child
+Kabupaten Bangli,,,,,,,,,,,,,city_or_child
+Kabupaten Banjar,,,,,,,,,,,,,province_sibling_avg
+Kabupaten Banjarnegara,,,,,,,,,,,,,city_or_child
+Kabupaten Bantaeng,,,,,,,,,,,,,city_or_child
+Kabupaten Bantul,,,,,,,,,,,,,city_or_child
+Kabupaten Banyuasin,,,,,,,,,,,,,city_or_child
+Kabupaten Banyumas,400000,425000,400000,425000,450000,475000,525000,550000,625000,650000,750000,800000,city_or_child
+Kabupaten Banyuwangi,,,,,,,,,,,,,city_or_child
+Kabupaten Barito Kuala,,,,,,,,,,,,,city_or_child
+Kabupaten Barito Selatan,,,,,,,,,,,,,city_or_child
+Kabupaten Barito Timur,,,,,,,,,,,,,city_or_child
+Kabupaten Barito Utara,,,,,,,,,,,,,city_or_child
+Kabupaten Barru,,,,,,,,,,,,,city_or_child
+Kabupaten Batang,,,,,,,,,,,,,city_or_child
+Kabupaten Batanghari,,,,,,,,,,,,,city_or_child
+Kabupaten Batu Bara,,,,,,,,,,,,,city_or_child
+Kabupaten Bekasi,500000,,600000,650000,700000,770000,800000,890000,900000,990000,1000000,1100000,city_or_child
+Kabupaten Belitung,,,,,,,,,,,,,city_or_child
+Kabupaten Belitung Timur,,,,,,,,,,,,,city_or_child
+Kabupaten Belu,,,,,,,,,,,,,city_or_child
+Kabupaten Bener Meriah,,,,,,,,,,,,,city_or_child
+Kabupaten Bengkalis,,,,,,,,,,,,,city_or_child
+Kabupaten Bengkayang,,,,,,,,,,,,,city_or_child
+Kabupaten Bengkulu Selatan,,,,,,,,,,,,,province_direct
+Kabupaten Bengkulu Tengah,,,,,,,,,,,,,province_direct
+Kabupaten Bengkulu Utara,,,,,,,,,,,,,province_direct
+Kabupaten Berau,,,,,,,,,,,,,city_or_child
+Kabupaten Biak Numfor,,,,,,,,,,,,,city_or_child
+Kabupaten Bima,,,,,,,,,,,,,city_or_child
+Kabupaten Bintan,,,,,,,,,,,,,city_or_child
+Kabupaten Bireuen,,,,,,,,,,,,,city_or_child
+Kabupaten Blitar,,,,,,,,,,,,,city_or_child
+Kabupaten Blora,,,,,,,,,,,,,city_or_child
+Kabupaten Boalemo,,,,,,,,,,,,,city_or_child
+Kabupaten Bogor,600000,,680000,720000,725000,800000,800000,880000,900000,1000000,1000000,1100000,city_or_child
+Kabupaten Bojonegoro,,,,,,,,,,,,,city_or_child
+Kabupaten Bolaang Mongondow,,,,,,,,,,,,,city_or_child
+Kabupaten Bolaang Mongondow Selatan,,,,,,,,,,,,,city_or_child
+Kabupaten Bolaang Mongondow Timur,,,,,,,,,,,,,city_or_child
+Kabupaten Bolaang Mongondow Utara,,,,,,,,,,,,,city_or_child
+Kabupaten Bombana,,,,,,,,,,,,,city_or_child
+Kabupaten Bondowoso,,,,,,,,,,,,,city_or_child
+Kabupaten Bone,,,,,,,,,,,,,city_or_child
+Kabupaten Bone Bolango,475000,500000,475000,500000,500000,550000,550000,600000,650000,700000,750000,800000,city_or_child
+Kabupaten Boven Digoel,,,,,,,,,,,,,city_or_child
+Kabupaten Boyolali,,,,,,,,,,,,,city_or_child
+Kabupaten Brebes,,,,,,,,,,,,,city_or_child
+Kabupaten Buleleng,,,,,,,,,,,,,city_or_child
+Kabupaten Bulukumba,,,,,,,,,,,,,city_or_child
+Kabupaten Bulungan,,,,,,,,,,,,,city_or_child
+Kabupaten Bungo,,,,,,,,,,,,,city_or_child
+Kabupaten Buol,,,,,,,,,,,,,city_or_child
+Kabupaten Buru,,,,,,,,,,,,,city_or_child
+Kabupaten Buru Selatan,500000,550000,550000,650000,600000,750000,700000,850000,850000,950000,950000,1050000,province_sibling_avg
+Kabupaten Buton,,,,,,,,,,,,,city_or_child
+Kabupaten Buton Selatan,,,,,,,,,,,,,province_sibling_avg
+Kabupaten Buton Tengah,,,,,,,,,,,,,province_sibling_avg
+Kabupaten Buton Utara,,,,,,,,,,,,,city_or_child
+Kabupaten Ciamis,,,,,,,,,,,,,city_or_child
+Kabupaten Cianjur,,,,,,,,,,,,,city_or_child
+Kabupaten Cilacap,,,,,,,,,,,,,city_or_child
+Kabupaten Cirebon,,,,,,,,,,,,,city_or_child
+Kabupaten Dairi,,,,,,,,,,,,,city_or_child
+Kabupaten Deiyai,,,,,,,,,,,,,city_or_child
+Kabupaten Deli Serdang,,,,,,,,,,,,,city_or_child
+Kabupaten Demak,,,,,,,,,,,,,city_or_child
+Kabupaten Dharmasraya,,,,,,,,,,,,,city_or_child
+Kabupaten Dogiyai,,,,,,,,,,,,,city_or_child
+Kabupaten Dompu,,,,,,,,,,,,,city_or_child
+Kabupaten Donggala,,,,,,,,,,,,,city_or_child
+Kabupaten Empat Lawang,,,,,,,,,,,,,city_or_child
+Kabupaten Ende,,,,,,,,,,,,,city_or_child
+Kabupaten Enrekang,,,,,,,,,,,,,city_or_child
+Kabupaten Fak Fak,,,,,,,,,,,,,city_or_child
+Kabupaten Flores Timur,,,,,,,,,,,,,city_or_child
+Kabupaten Garut,,,,,,,,,,,,,city_or_child
+Kabupaten Gayo Lues,,,,,,,,,,,,,city_or_child
+Kabupaten Gianyar,,,,,,,,,,,,,city_or_child
+Kabupaten Gorontalo,,,,,,,,,,,,,province_direct
+Kabupaten Gorontalo Utara,,,,,,,,,,,,,province_direct
+Kabupaten Gowa,,,,,,,,,,,,,city_or_child
+Kabupaten Gresik,,,,,,,,,,,,,city_or_child
+Kabupaten Grobogan,,,,,,,,,,,,,city_or_child
+Kabupaten Gunung Mas,,,,,,,,,,,,,city_or_child
+Kabupaten Gunungkidul,,,,,,,,,,,,,city_or_child
+Kabupaten Halmahera Barat,,,,,,,,,,,,,city_or_child
+Kabupaten Halmahera Selatan,,,,,,,,,,,,,city_or_child
+Kabupaten Halmahera Tengah,,,,,,,,,,,,,city_or_child
+Kabupaten Halmahera Timur,,,,,,,,,,,,,city_or_child
+Kabupaten Halmahera Utara,,,,,,,,,,,,,city_or_child
+Kabupaten Hulu Sungai Selatan,,,,,,,,,,,,,city_or_child
+Kabupaten Hulu Sungai Tengah,,,,,,,,,,,,,city_or_child
+Kabupaten Hulu Sungai Utara,,,,,,,,,,,,,city_or_child
+Kabupaten Humbang Hasundutan,,,,,,,,,,,,,city_or_child
+Kabupaten Indragiri Hilir,,,,,,,,,,,,,city_or_child
+Kabupaten Indragiri Hulu,,,,,,,,,,,,,city_or_child
+Kabupaten Indramayu,,,,,,,,,,,,,city_or_child
+Kabupaten Intan Jaya,,,,,,,,,,,,,city_or_child
+Kabupaten Jayapura,600000,,650000,800000,750000,900000,800000,1000000,900000,1100000,1000000,1250000,city_or_child
+Kabupaten Jayawijaya,,,,,,,,,,,,,city_or_child
+Kabupaten Jember,,,,,,,,,,,,,city_or_child
+Kabupaten Jembrana,,,,,,,,,,,,,city_or_child
+Kabupaten Jeneponto,,,,,,,,,,,,,city_or_child
+Kabupaten Jepara,,,,,,,,,,,,,city_or_child
+Kabupaten Jombang,,,,,,,,,,,,,city_or_child
+Kabupaten Kaimana,,,,,,,,,,,,,city_or_child
+Kabupaten Kampar,,,,,,,,,,,,,city_or_child
+Kabupaten Kapuas,,,,,,,,,,,,,city_or_child
+Kabupaten Kapuas Hulu,,,,,,,,,,,,,city_or_child
+Kabupaten Karanganyar,,,,,,,,,,,,,city_or_child
+Kabupaten Karangasem,,,,,,,,,,,,,city_or_child
+Kabupaten Karawang,,,,,,,,,,,,,city_or_child
+Kabupaten Karimun,,,,,,,,,,,,,city_or_child
+Kabupaten Karo,,,,,,,,,,,,,city_or_child
+Kabupaten Katingan,,,,,,,,,,,,,city_or_child
+Kabupaten Kaur,,,,,,,,,,,,,city_or_child
+Kabupaten Kayong Utara,,,,,,,,,,,,,city_or_child
+Kabupaten Kebumen,,,,,,,,,,,,,city_or_child
+Kabupaten Kediri,,,,,,,,,,,,,city_or_child
+Kabupaten Keerom,,,,,,,,,,,,,city_or_child
+Kabupaten Kendal,,,,,,,,,,,,,city_or_child
+Kabupaten Kep. Siau Tagulandang Biaro,550000,600000,550000,600000,600000,650000,650000,700000,750000,800000,850000,900000,province_sibling_avg
+Kabupaten Kepahiang,,,,,,,,,,,,,city_or_child
+Kabupaten Kepulauan Anambas,590000,,610000,660000,740000,775000,775000,825000,825000,875000,875000,910000,province_sibling_avg
+Kabupaten Kepulauan Aru,,,,,,,,,,,,,city_or_child
+Kabupaten Kepulauan Mentawai,,,,,,,,,,,,,city_or_child
+Kabupaten Kepulauan Meranti,,,,,,,,,,,,,city_or_child
+Kabupaten Kepulauan Sangihe,,,,,,,,,,,,,city_or_child
+Kabupaten Kepulauan Selayar,,,,,,,,,,,,,city_or_child
+Kabupaten Kepulauan Sula,,,,,,,,,,,,,city_or_child
+Kabupaten Kepulauan Talaud,,,,,,,,,,,,,city_or_child
+Kabupaten Kepulauan Tanimbar,500000,550000,550000,650000,600000,750000,700000,850000,850000,950000,950000,1050000,province_sibling_avg
+Kabupaten Kepulauan Yapen,,,,,,,,,,,,,city_or_child
+Kabupaten Kerinci,,,,,,,,,,,,,city_or_child
+Kabupaten Ketapang,,,,,,,,,,,,,city_or_child
+Kabupaten Klaten,,,,,,,,,,,,,city_or_child
+Kabupaten Klungkung,,,,,,,,,,,,,city_or_child
+Kabupaten Kolaka,,,,,,,,,,,,,city_or_child
+Kabupaten Kolaka Timur,,,,,,,,,,,,,province_sibling_avg
+Kabupaten Kolaka Utara,,,,,,,,,,,,,city_or_child
+Kabupaten Konawe,,,,,,,,,,,,,city_or_child
+Kabupaten Konawe Kepulauan,,,,,,,,,,,,,province_sibling_avg
+Kabupaten Konawe Selatan,,,,,,,,,,,,,city_or_child
+Kabupaten Konawe Utara,,,,,,,,,,,,,city_or_child
+Kabupaten Kotabaru,,,,,,,,,,,,,province_sibling_avg
+Kabupaten Kotawaringin Barat,,,,,,,,,,,,,city_or_child
+Kabupaten Kotawaringin Timur,,,,,,,,,,,,,city_or_child
+Kabupaten Kuantan Singingi,530000,,570000,600000,600000,650000,650000,700000,750000,800000,850000,900000,province_sibling_avg
+Kabupaten Kubu Raya,,,,,,,,,,,,,city_or_child
+Kabupaten Kudus,,,,,,,,,,,,,city_or_child
+Kabupaten Kulon Progo,,,,,,,,,,,,,city_or_child
+Kabupaten Kuningan,,,,,,,,,,,,,city_or_child
+Kabupaten Kupang,475000,500000,475000,500000,500000,550000,550000,600000,650000,700000,750000,800000,city_or_child
+Kabupaten Kutai Barat,,,,,,,,,,,,,city_or_child
+Kabupaten Kutai Kartanegara,,,,,,,,,,,,,city_or_child
+Kabupaten Kutai Timur,,,,,,,,,,,,,city_or_child
+Kabupaten Labuhanbatu,,,,,,,,,,,,,city_or_child
+Kabupaten Labuhanbatu Selatan,,,,,,,,,,,,,city_or_child
+Kabupaten Labuhanbatu Utara,,,,,,,,,,,,,city_or_child
+Kabupaten Lahat,,,,,,,,,,,,,city_or_child
+Kabupaten Lamandau,,,,,,,,,,,,,city_or_child
+Kabupaten Lamongan,,,,,,,,,,,,,city_or_child
+Kabupaten Lampung Barat,,,,,,,,,,,,,city_or_child
+Kabupaten Lampung Selatan,,,,,,,,,,,,,city_or_child
+Kabupaten Lampung Tengah,,,,,,,,,,,,,city_or_child
+Kabupaten Lampung Timur,,,,,,,,,,,,,city_or_child
+Kabupaten Lampung Utara,,,,,,,,,,,,,city_or_child
+Kabupaten Landak,,,,,,,,,,,,,city_or_child
+Kabupaten Langkat,550000,,600000,650000,680000,750000,700000,820000,800000,900000,900000,1000000,province_sibling_avg
+Kabupaten Lanny Jaya,,,,,,,,,,,,,city_or_child
+Kabupaten Lebak,,,,,,,,,,,,,city_or_child
+Kabupaten Lebong,,,,,,,,,,,,,city_or_child
+Kabupaten Lembata,,,,,,,,,,,,,city_or_child
+Kabupaten Lima Puluh Kota,,,,,,,,,,,,,province_sibling_avg
+Kabupaten Lingga,,,,,,,,,,,,,city_or_child
+Kabupaten Lombok Barat,,,,,,,,,,,,,city_or_child
+Kabupaten Lombok Tengah,,,,,,,,,,,,,city_or_child
+Kabupaten Lombok Timur,,,,,,,,,,,,,city_or_child
+Kabupaten Lombok Utara,,,,,,,,,,,,,city_or_child
+Kabupaten Lumajang,,,,,,,,,,,,,city_or_child
+Kabupaten Luwu,475000,500000,475000,500000,500000,550000,550000,600000,650000,700000,750000,800000,city_or_child
+Kabupaten Luwu Timur,,,,,,,,,,,,,city_or_child
+Kabupaten Luwu Utara,,,,,,,,,,,,,city_or_child
+Kabupaten Madiun,,,,,,,,,,,,,city_or_child
+Kabupaten Magelang,,,,,,,,,,,,,city_or_child
+Kabupaten Magetan,,,,,,,,,,,,,city_or_child
+Kabupaten Mahakam Ulu,522500,,572500,622500,627500,687500,705000,790000,775000,900000,875000,1000000,province_sibling_avg
+Kabupaten Majalengka,,,,,,,,,,,,,city_or_child
+Kabupaten Majene,,,,,,,,,,,,,city_or_child
+Kabupaten Malaka,475000,500000,475000,500000,500000,550000,550000,600000,650000,700000,750000,800000,province_sibling_avg
+Kabupaten Malang,,,,,,,,,,,,,city_or_child
+Kabupaten Malinau,,,,,,,,,,,,,city_or_child
+Kabupaten Maluku Barat Daya,500000,550000,550000,650000,600000,750000,700000,850000,850000,950000,950000,1050000,province_sibling_avg
+Kabupaten Maluku Tengah,,,,,,,,,,,,,city_or_child
+Kabupaten Maluku Tenggara,500000,550000,550000,650000,600000,750000,700000,850000,850000,950000,950000,1050000,province_sibling_avg
+Kabupaten Mamasa,,,,,,,,,,,,,city_or_child
+Kabupaten Mamberamo Raya,,,,,,,,,,,,,city_or_child
+Kabupaten Mamberamo Tengah,,,,,,,,,,,,,city_or_child
+Kabupaten Mamuju,,,,,,,,,,,,,city_or_child
+Kabupaten Mamuju Tengah,,,,,,,,,,,,,province_sibling_avg
+Kabupaten Mandailing Natal,,,,,,,,,,,,,city_or_child
+Kabupaten Manggarai,,,,,,,,,,,,,city_or_child
+Kabupaten Manggarai Barat,,,,,,,,,,,,,city_or_child
+Kabupaten Manggarai Timur,,,,,,,,,,,,,city_or_child
+Kabupaten Manokwari,,,,,,,,,,,,,city_or_child
+Kabupaten Manokwari Selatan,,,,,,,,,,,,,province_sibling_avg
+Kabupaten Mappi,,,,,,,,,,,,,city_or_child
+Kabupaten Maros,,,,,,,,,,,,,city_or_child
+Kabupaten Maybrat,,,,,,,,,,,,,city_or_child
+Kabupaten Melawi,,,,,,,,,,,,,city_or_child
+Kabupaten Mempawah,,,,,,,,,,,,,province_sibling_avg
+Kabupaten Merangin,,,,,,,,,,,,,city_or_child
+Kabupaten Merauke,,,,,,,,,,,,,province_sibling_avg
+Kabupaten Mesuji,,,,,,,,,,,,,city_or_child
+Kabupaten Mimika,,,,,,,,,,,,,city_or_child
+Kabupaten Minahasa,550000,600000,550000,600000,600000,650000,650000,700000,750000,800000,850000,900000,city_or_child
+Kabupaten Minahasa Selatan,,,,,,,,,,,,,city_or_child
+Kabupaten Minahasa Tenggara,,,,,,,,,,,,,city_or_child
+Kabupaten Minahasa Utara,,,,,,,,,,,,,city_or_child
+Kabupaten Mojokerto,,,,,,,,,,,,,city_or_child
+Kabupaten Morowali,,,,,,,,,,,,,city_or_child
+Kabupaten Morowali Utara,,,,,,,,,,,,,province_sibling_avg
+Kabupaten Muara Enim,,,,,,,,,,,,,city_or_child
+Kabupaten Muaro Jambi,,,,,,,,,,,,,city_or_child
+Kabupaten Mukomuko,,,,,,,,,,,,,city_or_child
+Kabupaten Muna,,,,,,,,,,,,,city_or_child
+Kabupaten Muna Barat,,,,,,,,,,,,,province_sibling_avg
+Kabupaten Murung Raya,,,,,,,,,,,,,city_or_child
+Kabupaten Musi Banyuasin,,,,,,,,,,,,,province_sibling_avg
+Kabupaten Musi Rawas,,,,,,,,,,,,,city_or_child
+Kabupaten Musi Rawas Utara,,,,,,,,,,,,,province_sibling_avg
+Kabupaten Nabire,,,,,,,,,,,,,city_or_child
+Kabupaten Nagan Raya,,,,,,,,,,,,,city_or_child
+Kabupaten Nagekeo,,,,,,,,,,,,,city_or_child
+Kabupaten Natuna,,,,,,,,,,,,,city_or_child
+Kabupaten Nduga,,,,,,,,,,,,,city_or_child
+Kabupaten Ngada,,,,,,,,,,,,,city_or_child
+Kabupaten Nganjuk,,,,,,,,,,,,,city_or_child
+Kabupaten Ngawi,,,,,,,,,,,,,city_or_child
+Kabupaten Nias,,,,,,,,,,,,,city_or_child
+Kabupaten Nias Barat,,,,,,,,,,,,,city_or_child
+Kabupaten Nias Selatan,,,,,,,,,,,,,city_or_child
+Kabupaten Nias Utara,,,,,,,,,,,,,city_or_child
+Kabupaten Nunukan,,,,,,,,,,,,,city_or_child
+Kabupaten Ogan Ilir,,,,,,,,,,,,,city_or_child
+Kabupaten Ogan Komering Ilir,,,,,,,,,,,,,city_or_child
+Kabupaten Ogan Komering Ulu,,,,,,,,,,,,,city_or_child
+Kabupaten Ogan Komering Ulu Selatan,,,,,,,,,,,,,city_or_child
+Kabupaten Ogan Komering Ulu Timur,,,,,,,,,,,,,city_or_child
+Kabupaten Pacitan,,,,,,,,,,,,,city_or_child
+Kabupaten Padang Lawas,,,,,,,,,,,,,city_or_child
+Kabupaten Padang Lawas Utara,,,,,,,,,,,,,city_or_child
+Kabupaten Padang Pariaman,,,,,,,,,,,,,province_sibling_avg
+Kabupaten Pakpak Bharat,550000,,600000,650000,680000,750000,700000,820000,800000,900000,900000,1000000,province_sibling_avg
+Kabupaten Pamekasan,,,,,,,,,,,,,city_or_child
+Kabupaten Pandeglang,,,,,,,,,,,,,city_or_child
+Kabupaten Pangandaran,580000,,668000,712000,735000,808000,820000,904000,920000,1016000,1020000,1120000,province_sibling_avg
+Kabupaten Pangkajene dan Kepulauan,,,,,,,,,,,,,city_or_child
+Kabupaten Paniai,,,,,,,,,,,,,city_or_child
+Kabupaten Parigi Moutong,,,,,,,,,,,,,city_or_child
+Kabupaten Pasaman,,,,,,,,,,,,,city_or_child
+Kabupaten Pasaman Barat,,,,,,,,,,,,,province_sibling_avg
+Kabupaten Pasangkayu,,,,,,,,,,,,,city_or_child
+Kabupaten Paser,,,,,,,,,,,,,city_or_child
+Kabupaten Pasuruan,,,,,,,,,,,,,city_or_child
+Kabupaten Pati,,,,,,,,,,,,,city_or_child
+Kabupaten Pegunungan Arfak,,,,,,,,,,,,,province_sibling_avg
+Kabupaten Pegunungan Bintang,,,,,,,,,,,,,city_or_child
+Kabupaten Pekalongan,,,,,,,,,,,,,city_or_child
+Kabupaten Pelalawan,530000,,570000,600000,600000,650000,650000,700000,750000,800000,850000,900000,province_sibling_avg
+Kabupaten Pemalang,,,,,,,,,,,,,city_or_child
+Kabupaten Penajam Paser Utara,522500,,572500,622500,627500,687500,705000,790000,775000,900000,875000,1000000,province_sibling_avg
+Kabupaten Penukal Abab Lematang Ilir,,,,,,,,,,,,,province_sibling_avg
+Kabupaten Pesawaran,,,,,,,,,,,,,city_or_child
+Kabupaten Pesisir Barat,,,,,,,,,,,,,province_direct
+Kabupaten Pesisir Selatan,,,,,,,,,,,,,city_or_child
+Kabupaten Pidie,,,,,,,,,,,,,province_sibling_avg
+Kabupaten Pidie Jaya,,,,,,,,,,,,,city_or_child
+Kabupaten Pinrang,475000,500000,475000,500000,500000,550000,550000,600000,650000,700000,750000,800000,province_sibling_avg
+Kabupaten Pohuwato,,,,,,,,,,,,,city_or_child
+Kabupaten Polewali Mandar,,,,,,,,,,,,,city_or_child
+Kabupaten Ponorogo,,,,,,,,,,,,,city_or_child
+Kabupaten Poso,,,,,,,,,,,,,city_or_child
+Kabupaten Pringsewu,,,,,,,,,,,,,city_or_child
+Kabupaten Probolinggo,,,,,,,,,,,,,city_or_child
+Kabupaten Pulang Pisau,,,,,,,,,,,,,city_or_child
+Kabupaten Pulau Morotai,,,,,,,,,,,,,city_or_child
+Kabupaten Pulau Taliabu,500000,,550000,600000,600000,700000,700000,800000,800000,900000,900000,1000000,province_sibling_avg
+Kabupaten Puncak,,,,,,,,,,,,,province_sibling_avg
+Kabupaten Puncak Jaya,,,,,,,,,,,,,city_or_child
+Kabupaten Purbalingga,,,,,,,,,,,,,city_or_child
+Kabupaten Purwakarta,,,,,,,,,,,,,city_or_child
+Kabupaten Purworejo,,,,,,,,,,,,,city_or_child
+Kabupaten Raja Ampat,,,,,,,,,,,,,city_or_child
+Kabupaten Rejang Lebong,,,,,,,,,,,,,city_or_child
+Kabupaten Rembang,,,,,,,,,,,,,city_or_child
+Kabupaten Rokan Hilir,530000,,570000,600000,600000,650000,650000,700000,750000,800000,850000,900000,province_sibling_avg
+Kabupaten Rokan Hulu,530000,,570000,600000,600000,650000,650000,700000,750000,800000,850000,900000,province_sibling_avg
+Kabupaten Rote Ndao,,,,,,,,,,,,,city_or_child
+Kabupaten Sabu Raijua,,,,,,,,,,,,,city_or_child
+Kabupaten Sambas,,,,,,,,,,,,,city_or_child
+Kabupaten Samosir,,,,,,,,,,,,,city_or_child
+Kabupaten Sampang,,,,,,,,,,,,,city_or_child
+Kabupaten Sanggau,,,,,,,,,,,,,city_or_child
+Kabupaten Sarmi,,,,,,,,,,,,,city_or_child
+Kabupaten Sarolangun,,,,,,,,,,,,,city_or_child
+Kabupaten Sekadau,,,,,,,,,,,,,city_or_child
+Kabupaten Seluma,,,,,,,,,,,,,city_or_child
+Kabupaten Semarang,437500,425000,460000,497500,550000,617500,657500,695000,737500,775000,850000,900000,province_sibling_avg
+Kabupaten Seram Bagian Barat,,,,,,,,,,,,,city_or_child
+Kabupaten Seram Bagian Timur,,,,,,,,,,,,,city_or_child
+Kabupaten Serang,,,,,,,,,,,,,city_or_child
+Kabupaten Serdang Bedagai,550000,,600000,650000,680000,750000,700000,820000,800000,900000,900000,1000000,province_sibling_avg
+Kabupaten Seruyan,,,,,,,,,,,,,city_or_child
+Kabupaten Siak,530000,,570000,600000,600000,650000,650000,700000,750000,800000,850000,900000,province_sibling_avg
+Kabupaten Sidenreng Rappang,,,,,,,,,,,,,city_or_child
+Kabupaten Sidoarjo,,,,,,,,,,,,,city_or_child
+Kabupaten Sigi,,,,,,,,,,,,,city_or_child
+Kabupaten Sijunjung,,,,,,,,,,,,,city_or_child
+Kabupaten Sikka,,,,,,,,,,,,,city_or_child
+Kabupaten Simalungun,,,,,,,,,,,,,city_or_child
+Kabupaten Simeulue,,,,,,,,,,,,,city_or_child
+Kabupaten Sinjai,,,,,,,,,,,,,city_or_child
+Kabupaten Sintang,,,,,,,,,,,,,city_or_child
+Kabupaten Situbondo,,,,,,,,,,,,,city_or_child
+Kabupaten Sleman,,,,,,,,,,,,,city_or_child
+Kabupaten Solok,,,,,,,,,,,,,province_sibling_avg
+Kabupaten Solok Selatan,,,,,,,,,,,,,city_or_child
+Kabupaten Soppeng,,,,,,,,,,,,,city_or_child
+Kabupaten Sorong,550000,,600000,660000,700000,780000,800000,890000,900000,1000000,1000000,1100000,province_sibling_avg
+Kabupaten Sorong Selatan,550000,,600000,660000,700000,780000,800000,890000,900000,1000000,1000000,1100000,city_or_child
+Kabupaten Sragen,,,,,,,,,,,,,city_or_child
+Kabupaten Subang,,,,,,,,,,,,,city_or_child
+Kabupaten Sukabumi,,,,,,,,,,,,,city_or_child
+Kabupaten Sukamara,,,,,,,,,,,,,city_or_child
+Kabupaten Sukoharjo,,,,,,,,,,,,,city_or_child
+Kabupaten Sumba Barat,,,,,,,,,,,,,city_or_child
+Kabupaten Sumba Barat Daya,,,,,,,,,,,,,city_or_child
+Kabupaten Sumba Tengah,,,,,,,,,,,,,city_or_child
+Kabupaten Sumba Timur,,,,,,,,,,,,,city_or_child
+Kabupaten Sumbawa,,,,,,,,,,,,,city_or_child
+Kabupaten Sumbawa Barat,,,,,,,,,,,,,city_or_child
+Kabupaten Sumedang,,,,,,,,,,,,,city_or_child
+Kabupaten Sumenep,,,,,,,,,,,,,city_or_child
+Kabupaten Supiori,,,,,,,,,,,,,city_or_child
+Kabupaten Tabalong,,,,,,,,,,,,,city_or_child
+Kabupaten Tabanan,,,,,,,,,,,,,city_or_child
+Kabupaten Takalar,,,,,,,,,,,,,city_or_child
+Kabupaten Tambrauw,,,,,,,,,,,,,city_or_child
+Kabupaten Tana Tidung,,,,,,,,,,,,,city_or_child
+Kabupaten Tana Toraja,,,,,,,,,,,,,city_or_child
+Kabupaten Tanah Bumbu,,,,,,,,,,,,,city_or_child
+Kabupaten Tanah Datar,,,,,,,,,,,,,province_sibling_avg
+Kabupaten Tanah Laut,,,,,,,,,,,,,city_or_child
+Kabupaten Tangerang,750000,,830000,870000,875000,950000,950000,1030000,1050000,1150000,1150000,1250000,city_or_child
+Kabupaten Tanggamus,,,,,,,,,,,,,city_or_child
+Kabupaten Tanjung Jabung Barat,,,,,,,,,,,,,city_or_child
+Kabupaten Tanjung Jabung Timur,,,,,,,,,,,,,city_or_child
+Kabupaten Tapanuli Selatan,,,,,,,,,,,,,city_or_child
+Kabupaten Tapanuli Tengah,,,,,,,,,,,,,city_or_child
+Kabupaten Tapanuli Utara,,,,,,,,,,,,,city_or_child
+Kabupaten Tapin,,,,,,,,,,,,,city_or_child
+Kabupaten Tasikmalaya,,,,,,,,,,,,,city_or_child
+Kabupaten Tebo,,,,,,,,,,,,,city_or_child
+Kabupaten Tegal,,,,,,,,,,,,,city_or_child
+Kabupaten Teluk Bintuni,,,,,,,,,,,,,city_or_child
+Kabupaten Teluk Wondama,,,,,,,,,,,,,city_or_child
+Kabupaten Temanggung,,,,,,,,,,,,,city_or_child
+Kabupaten Timor Tengah Selatan,,,,,,,,,,,,,city_or_child
+Kabupaten Timor Tengah Utara,,,,,,,,,,,,,city_or_child
+Kabupaten Toba,550000,,600000,650000,680000,750000,700000,820000,800000,900000,900000,1000000,province_sibling_avg
+Kabupaten Tojo Una Una,,,,,,,,,,,,,city_or_child
+Kabupaten Toli-Toli,,,,,,,,,,,,,city_or_child
+Kabupaten Tolikara,,,,,,,,,,,,,city_or_child
+Kabupaten Toraja Utara,,,,,,,,,,,,,city_or_child
+Kabupaten Trenggalek,,,,,,,,,,,,,city_or_child
+Kabupaten Tuban,,,,,,,,,,,,,city_or_child
+Kabupaten Tulang Bawang,,,,,,,,,,,,,city_or_child
+Kabupaten Tulang Bawang Barat,,,,,,,,,,,,,province_direct
+Kabupaten Tulungagung,,,,,,,,,,,,,city_or_child
+Kabupaten Wajo,,,,,,,,,,,,,city_or_child
+Kabupaten Wakatobi,,,,,,,,,,,,,city_or_child
+Kabupaten Waropen,,,,,,,,,,,,,city_or_child
+Kabupaten Way Kanan,,,,,,,,,,,,,city_or_child
+Kabupaten Wonogiri,,,,,,,,,,,,,city_or_child
+Kabupaten Wonosobo,,,,,,,,,,,,,city_or_child
+Kabupaten Yahukimo,,,,,,,,,,,,,city_or_child
+Kabupaten Yalimo,,,,,,,,,,,,,city_or_child
+Kota Administrasi Jakarta Barat,800000,,880000,920000,925000,1000000,1000000,1080000,1100000,1200000,1200000,1300000,city_or_child
+Kota Administrasi Jakarta Pusat,800000,,880000,920000,925000,1000000,1000000,1080000,1100000,1200000,1200000,1300000,city_or_child
+Kota Administrasi Jakarta Selatan,800000,,880000,920000,925000,1000000,1000000,1080000,1100000,1200000,1200000,1300000,city_or_child
+Kota Administrasi Jakarta Timur,800000,,880000,920000,925000,1000000,1000000,1080000,1100000,1200000,1200000,1300000,city_or_child
+Kota Administrasi Jakarta Utara,800000,,880000,920000,925000,1000000,1000000,1080000,1100000,1200000,1200000,1300000,city_or_child
+Kota Ambon,500000,550000,550000,650000,600000,750000,700000,850000,850000,950000,950000,1050000,city_or_child
+Kota Balikpapan,525000,,575000,625000,630000,700000,720000,820000,800000,950000,900000,1050000,city_or_child
+Kota Banda Aceh,,,,,,,,,,,,,city_or_child
+Kota Bandar Lampung,,,,,,,,,,,,,city_or_child
+Kota Bandung,580000,,668000,712000,735000,808000,820000,904000,920000,1016000,1020000,1120000,province_sibling_avg
+Kota Banjar,,,,,,,,,,,,,city_or_child
+Kota Banjarbaru,,,,,,,,,,,,,city_or_child
+Kota Banjarmasin,,,,,,,,,,,,,city_or_child
+Kota Batam,590000,,610000,660000,740000,775000,775000,825000,825000,875000,875000,910000,city_or_child
+Kota Batu,,,,,,,,,,,,,city_or_child
+Kota Bau Bau,,,,,,,,,,,,,city_or_child
+Kota Bekasi,500000,,600000,650000,700000,770000,800000,890000,900000,990000,1000000,1100000,city_or_child
+Kota Bengkulu,,,,,,,,,,,,,province_direct
+Kota Bima,,,,,,,,,,,,,city_or_child
+Kota Binjai,,,,,,,,,,,,,city_or_child
+Kota Bitung,550000,600000,550000,600000,600000,650000,650000,700000,750000,800000,850000,900000,city_or_child
+Kota Blitar,,,,,,,,,,,,,city_or_child
+Kota Bogor,600000,,680000,720000,725000,800000,800000,880000,900000,1000000,1000000,1100000,city_or_child
+Kota Bontang,,,,,,,,,,,,,city_or_child
+Kota Bukittinggi,,,,,,,,,,,,,city_or_child
+Kota Cilegon,,,,,,,,,,,,,city_or_child
+Kota Cimahi,,,,,,,,,,,,,city_or_child
+Kota Cirebon,,,,,,,,,,,,,city_or_child
+Kota Denpasar,525000,,565000,610000,695000,760000,795000,840000,890000,980000,1000000,1100000,city_or_child
+Kota Depok,700000,,780000,820000,825000,900000,900000,980000,1000000,1100000,1100000,1200000,city_or_child
+Kota Dumai,,,,,,,,,,,,,city_or_child
+Kota Gorontalo,,,,,,,,,,,,,province_direct
+Kota Gunungsitoli,,,,,,,,,,,,,city_or_child
+Kota Jambi,,,,,,,,,,,,,province_direct
+Kota Jayapura,600000,,650000,800000,750000,900000,800000,1000000,900000,1100000,1000000,1250000,city_or_child
+Kota Kediri,,,,,,,,,,,,,city_or_child
+Kota Kendari,,,,,,,,,,,,,city_or_child
+Kota Kotamobagu,,,,,,,,,,,,,city_or_child
+Kota Kupang,475000,500000,475000,500000,500000,550000,550000,600000,650000,700000,750000,800000,city_or_child
+Kota Langsa,,,,,,,,,,,,,city_or_child
+Kota Lhokseumawe,,,,,,,,,,,,,city_or_child
+Kota Lubuk Linggau,,,,,,,,,,,,,city_or_child
+Kota Madiun,,,,,,,,,,,,,city_or_child
+Kota Magelang,,,,,,,,,,,,,city_or_child
+Kota Makassar,,,,,,,,,,,,,city_or_child
+Kota Malang,,,,,,,,,,,,,city_or_child
+Kota Manado,550000,600000,550000,600000,600000,650000,650000,700000,750000,800000,850000,900000,city_or_child
+Kota Mataram,,,,,,,,,,,,,city_or_child
+Kota Medan,550000,,600000,650000,680000,750000,700000,820000,800000,900000,900000,1000000,city_or_child
+Kota Metro,,,,,,,,,,,,,city_or_child
+Kota Mojokerto,,,,,,,,,,,,,city_or_child
+Kota Padang,,,,,,,,,,,,,city_or_child
+Kota Padang Panjang,,,,,,,,,,,,,city_or_child
+Kota Padangsidimpuan,,,,,,,,,,,,,city_or_child
+Kota Pagar Alam,,,,,,,,,,,,,city_or_child
+Kota Palangkaraya,500000,550000,500000,550000,550000,600000,600000,650000,700000,750000,800000,850000,city_or_child
+Kota Palembang,,,,,,,,,,,,,city_or_child
+Kota Palopo,475000,500000,475000,500000,500000,550000,550000,600000,650000,700000,750000,800000,city_or_child
+Kota Palu,,,,,,,,,,,,,city_or_child
+Kota Pangkal Pinang,,,,,,,,,,,,,city_or_child
+Kota Parepare,,,,,,,,,,,,,city_or_child
+Kota Pariaman,,,,,,,,,,,,,city_or_child
+Kota Pasuruan,,,,,,,,,,,,,city_or_child
+Kota Payakumbuh,,,,,,,,,,,,,city_or_child
+Kota Pekalongan,,,,,,,,,,,,,city_or_child
+Kota Pekanbaru,530000,,570000,600000,600000,650000,650000,700000,750000,800000,850000,900000,city_or_child
+Kota Pematangsiantar,550000,,600000,650000,680000,750000,700000,820000,800000,900000,900000,1000000,province_sibling_avg
+Kota Pontianak,,,,,,,,,,,,,city_or_child
+Kota Prabumulih,,,,,,,,,,,,,city_or_child
+Kota Probolinggo,,,,,,,,,,,,,city_or_child
+Kota Sabang,,,,,,,,,,,,,city_or_child
+Kota Salatiga,,,,,,,,,,,,,city_or_child
+Kota Samarinda,520000,,570000,620000,625000,675000,690000,760000,750000,850000,850000,950000,city_or_child
+Kota Sawahlunto,,,,,,,,,,,,,city_or_child
+Kota Semarang,437500,425000,460000,497500,550000,617500,657500,695000,737500,775000,850000,900000,province_sibling_avg
+Kota Serang,,,,,,,,,,,,,city_or_child
+Kota Sibolga,,,,,,,,,,,,,city_or_child
+Kota Singkawang,,,,,,,,,,,,,province_sibling_avg
+Kota Solok,,,,,,,,,,,,,province_sibling_avg
+Kota Sorong,550000,,600000,660000,700000,780000,800000,890000,900000,1000000,1000000,1100000,province_sibling_avg
+Kota Subulussalam,,,,,,,,,,,,,city_or_child
+Kota Sukabumi,,,,,,,,,,,,,city_or_child
+Kota Sungai Penuh,,,,,,,,,,,,,city_or_child
+Kota Surabaya,450000,,500000,550000,620000,680000,700000,760000,800000,850000,900000,950000,city_or_child
+Kota Surakarta,475000,,520000,570000,650000,760000,790000,840000,850000,900000,950000,1000000,city_or_child
+Kota Tangerang,750000,,830000,870000,875000,950000,950000,1030000,1050000,1150000,1150000,1250000,city_or_child
+Kota Tangerang Selatan,750000,,830000,870000,875000,950000,950000,1030000,1050000,1150000,1150000,1250000,city_or_child
+Kota Tanjung Pinang,590000,,610000,660000,740000,775000,775000,825000,825000,875000,875000,910000,province_sibling_avg
+Kota Tanjungbalai,,,,,,,,,,,,,city_or_child
+Kota Tarakan,,,,,,,,,,,,,city_or_child
+Kota Tasikmalaya,,,,,,,,,,,,,city_or_child
+Kota Tebing Tinggi,,,,,,,,,,,,,city_or_child
+Kota Tegal,,,,,,,,,,,,,city_or_child
+Kota Ternate,500000,,550000,600000,600000,700000,700000,800000,800000,900000,900000,1000000,city_or_child
+Kota Tidore Kepulauan,,,,,,,,,,,,,city_or_child
+Kota Tomohon,550000,600000,550000,600000,600000,650000,650000,700000,750000,800000,850000,900000,city_or_child
+Kota Tual,,,,,,,,,,,,,city_or_child
+Kota Yogyakarta,450000,,450000,490000,600000,650000,700000,760000,800000,870000,900000,990000,province_direct

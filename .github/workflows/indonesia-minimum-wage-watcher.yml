@@ -1,0 +1,47 @@
+name: Indonesia Minimum Wage Watcher
+
+on:
+  schedule:
+    # Peak statutory window (Nov-Dec): check every 6 hours for new Governor UMP/UMK decrees
+    - cron: '0 */6 * 11-12 *'
+    # Sectoral & revision window (Jan-Feb): check daily at 09:00 WIB (02:00 UTC)
+    - cron: '0 2 * 1-2 *'
+    # Maintenance window (Mar-Oct): weekly Monday heartbeat at 09:00 WIB (02:00 UTC)
+    - cron: '0 2 * 3-10 1'
+  workflow_dispatch:
+    inputs:
+      rebuild_csv:
+        description: 'Rebuild 514-city verified CSV from local signed PDFs after probe'
+        required: false
+        default: 'false'
+        type: boolean
+
+permissions:
+  contents: read
+
+jobs:
+  watch-minimum-wages:
+    name: Probe Decrees, Verify 514-City Gates & Snapshot Diff
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Run Indonesia Minimum Wage Watcher
+        run: npx tsx scripts/watchMinimumWages.ts
+
+      - name: Optional 514-City Corpus Rebuild
+        if: ${{ inputs.rebuild_csv == true }}
+        run: npx tsx scripts/buildVerifiedOcrDatasets.ts
+
+      - name: Run Watcher & Wage Engine Verification Tests
+        run: npx tsx --test src/utils/wageWatcher.test.ts src/utils/wageEngine.test.ts src/utils/ocrEngine.test.ts
