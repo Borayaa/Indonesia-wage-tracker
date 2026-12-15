@@ -27,21 +27,24 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+
       - name: Setup Node.js 22
         uses: actions/setup-node@v4
         with:
           node-version: '22'
-          cache: 'npm'
+          cache: 'pnpm'
 
       - name: Install dependencies
-        run: npm ci
+        run: pnpm install --frozen-lockfile
 
       - name: Run Indonesia Minimum Wage Watcher
-        run: npx tsx scripts/watchMinimumWages.ts
+        run: pnpm exec tsx scripts/watchMinimumWages.ts
 
       - name: Optional 514-City Corpus Rebuild
         if: ${{ inputs.rebuild_csv == true }}
-        run: npx tsx scripts/buildVerifiedOcrDatasets.ts
+        run: pnpm exec tsx scripts/buildVerifiedOcrDatasets.ts
 
       - name: Run Watcher & Wage Engine Verification Tests
-        run: npx tsx --test src/utils/wageWatcher.test.ts src/utils/wageEngine.test.ts src/utils/ocrEngine.test.ts
+        run: pnpm exec tsx --test src/utils/wageWatcher.test.ts src/utils/wageEngine.test.ts src/utils/ocrEngine.test.ts
